@@ -1,0 +1,712 @@
+*{
+    margin: 0;
+    padding: 0;
+} 
+
+/* navbar */
+
+.navbar{
+    height: 70px;
+    width: 100%;
+    background-color: red;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.logo{
+    height: 60px;
+    width: 200px;
+    align-items: center;
+    justify-content: space-evenly;
+    display: flex;
+}
+
+.logo p{
+    font-size: 2.5rem;
+    color: white;
+    font-weight: bold;
+}
+
+.location a{
+    height: 60px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: white;
+    text-decoration: none;
+}
+
+.space{
+    width: 650px;
+}
+
+.nav-search{
+    height: 40px;
+    width: 450px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: white;
+    border-radius: 5px;
+    font-size: 1.3rem;
+    gap: 10px;
+}
+
+.search{
+    height: 35px;
+    width: 400px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.profile{
+    height: 50px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.track{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+}
+
+.color1:hover{
+    color: red;
+}
+.track i{
+    font-size: 1.5rem;
+    margin-bottom: 4px;
+}
+
+.cart{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+}
+
+.cart i{
+    font-size: 1.5rem;
+    margin-bottom: 2px;
+}
+
+.user{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+}
+
+.color2:hover{
+    color: blue;
+}
+.user i{
+    font-size: 1.5rem;
+    margin-bottom: 2px;
+}
+
+/* menubar */
+
+.scale:hover{
+    font-size: 1.9rem;
+    color: red;
+}
+.menu{
+    height: 50px;
+    width: 100%;
+    background-color: #ffffff;
+    filter: drop-shadow(0 4px 4px rgba(0, 0, 0, .25));
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.menu p{
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+
+/* silder */
+
+.silder{
+    height: 900px;
+    width: 100%;
+    background-image: url(https://content.jdmagicbox.com/v2/comp/kozhikode/j8/0495px495.x495.240826200158.i5j8/catalogue/cake-lounge-westhill-kozhikode-cake-shops-3rhst9pv3f.jpg);
+    background-size: cover;
+}
+
+/* menu-silder */
+
+.m-silder{
+    height: 550px;
+    width: 100%;
+    background-color:#ffe8ee;
+}
+
+.name1{
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.name1 p{
+    margin-top: 40px;
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: red;
+}
+
+.name2{
+    margin-top: 10px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.name2 p{
+    margin-top: 20px;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.box{
+    margin-top: 20px;
+    height: 330px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.size:hover{
+    zoom: 120%;
+}
+
+.box1{
+    height: 290px;
+    width: 220px;
+    background-image: url(https://bkmedia.bakingo.com/Regular-Cake.jpg?tr=w-227,dpr-1&q=50);
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.box2{
+     height: 290px;
+    width: 220px;
+    background-image: url(https://bkmedia.bakingo.com/Signature.jpg?tr=w-227,dpr-1&q=50);
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.box3{
+    height: 290px;
+    width: 220px;
+    background-image: url(Theme-Cake\ \(2\).webp);
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.box4{
+    height: 290px;
+    width: 220px;
+    background-image: url(Dessert\ \(2\).webp);
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.box5{
+    height: 290px;
+    width: 220px;
+    background-image: url(Savory-desktop.webp);
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.box6{
+    height: 290px;
+    width: 220px;
+    background-image: url(Hamper\ \(2\).webp);
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.box-name{
+    height: 30px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.2rem;
+}
+
+/* Product */
+
+.product{
+    height: 400px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.indian-loves{
+    height: 40px;
+    width: 100%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.indian-loves p{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: red;
+}
+
+.Bestsellers{
+    height: 40px;
+    width: 100%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.Bestsellers p{
+    font-size: 1.5rem;
+    color: rgb(134, 132, 132);
+}
+
+/* product-pic1 */
+
+.product-pic1{
+    height: 460px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.pic-box1{
+    height: 330px; ;
+    width: 260px ;
+    border-radius: 20px;
+}
+
+.pic1{
+    border-radius: 20px;
+    height:250px ;
+    width: 250px;
+    background-image: url(https://bkmedia.bakingo.com/choco-truffle-cake0005choc-a.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/choco-truffle-cake0005choc-BBB_1.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/choco-truffle-cake0005choc-CCC_2.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/choco-truffle-cake0005choc-DDD_1.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/choco-truffle-cake0005choc-EEE_1.jpg?tr=h-265,w-265);
+    background-size: cover;
+}
+
+.p-n1{
+    font-size: 1.3rem;
+    font-weight: bolder;
+}
+
+.Rs1{
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* product-pic2 */
+
+.product-pic2{
+    height: 460px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.pic-box2{
+    height: 330px; ;
+    width: 260px ;
+    border-radius: 20px;
+}
+
+.pic2{
+    border-radius: 20px;
+    height:250px ;
+    width: 250px;
+    background-image: url(https://bkmedia.bakingo.com/choco-vanilla-cake0006chva-AAA.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/choco-vanilla-cake0006chva-BBB.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/choco-vanilla-cake0006chva-CCC.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/choco-vanilla-cake0006chva-DDD.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/choco-vanilla-cake0006chva-EEE.jpg?tr=h-265,w-265);
+    background-size: cover;
+}
+
+.p-n2{
+    font-size: 1.3rem;
+    font-weight: bolder;
+}
+
+.Rs2{
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* product-pic3 */
+
+.product-pic3{
+    height: 460px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.pic-box3{
+    height: 330px; ;
+    width: 260px ;
+    border-radius: 20px;
+}
+
+.pic3{
+    border-radius: 20px;
+    height:250px ;
+    width: 250px;
+    background-image: url(https://bkmedia.bakingo.com/fresh-fruit-cake0014frui-AAAA.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/fresh-fruit-cake0014frui-BBBB.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/fresh-fruit-cake0014frui-CCCC.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/fresh-fruit-cake0014frui-DDDDD.jpg?tr=h-265,w-265);
+    background-size: cover;
+}
+
+.p-n3{
+    font-size: 1.3rem;
+    font-weight: bolder;
+}
+
+.Rs3{
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* product-pic4 */
+
+.product-pic4{
+    height: 460px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.pic-box4{
+    height: 330px; ;
+    width: 260px ;
+    border-radius: 20px;
+}
+
+.pic4{
+    border-radius: 20px;
+    height:250px ;
+    width: 250px;
+    background-image: url(https://bkmedia.bakingo.com/pista-topped-rasmalai-cake-cake3550rash-A.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/pista-topped-rasmalai-cake-cake3550rash-B.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/pista-topped-rasmalai-cake-cake3550rash-C.jpg?tr=h-265,w-265);
+    background-size: cover;
+}
+
+.p-n4{
+    font-size: 1.3rem;
+    font-weight: bolder;
+}
+
+.Rs4{
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* product-pic5 */
+
+.product-pic5{
+    height: 460px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.pic-box5{
+    height: 330px; ;
+    width: 260px ;
+    border-radius: 20px;
+}
+
+.pic5{
+    border-radius: 20px;
+    height:250px ;
+    width: 250px;
+    background-image: url(https://bkmedia.bakingo.com/sq-pineapple-cake0022pifr-AAA_1.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/sq-pineapple-cake0022pifr-BBB_0.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/sq-pineapple-cake0022pifr-CCC_0.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/sq-pineapple-cake0022pifr-DDD_0.jpg?tr=h-265,w-265);
+    background-size: cover;
+}
+
+.p-n5{
+    font-size: 1.3rem;
+    font-weight: bolder;
+}
+
+.Rs5{
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* product-pic6 */
+
+.product-pic6{
+    height: 460px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.pic-box6{
+    height: 330px; ;
+    width: 260px ;
+    border-radius: 20px;
+}
+
+.pic6{
+    border-radius: 20px;
+    height:250px ;
+    width: 250px;
+    background-image: url(https://bkmedia.bakingo.com/black-forest-cake0001chbl-AAAA1.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/black-forest-cake0001chbl-BBBB3.jpg?tr=h-265,w-265,https://bkmedia.bakingo.com/black-forest-cake0001chbl-CCCC2.jpg?tr=h-265,w-265);
+    background-size: cover;
+}
+
+.p-n6{
+    font-size: 1.3rem;
+    font-weight: bolder;
+}
+
+.Rs6{
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.pic-zoom:hover{
+    zoom: 110%;
+}
+
+.view-all{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1rem;
+    color: #ffe8ee;
+}
+
+.promise{
+    height: 400px;
+    background-color: #edcad3;
+}
+
+.head-name{
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.head-name p{
+    color: red;
+    font-size: 3rem;
+    font-weight: bolder;
+    margin-top: 20px;
+}
+.head-name2{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.head-name2 p{
+    color: #696768;
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+.promics-pic{
+    height: 250px;
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.pro-pic1{
+    height: 200px;
+    width: 250px;
+}
+
+.pho1{
+    height: 130px;
+    width: 200px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-image: url(https://bkmedia.bakingo.com/on-time-delivery_0.png?tr=w-139,dpr-1&q=50);
+    background-size: cover;
+}
+.pho1name{
+    height: 40px;
+    width:200px;
+    align-items: center;
+    justify-content: center;
+}
+
+.pho1name p{
+    font-size: 1.2rem;
+    font-weight: bolder;
+}
+
+.pro-pic2{
+    height: 200px;
+    width: 250px;
+}
+
+.pho2{
+    height: 130px;
+    width: 200px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-image: url(https://bkmedia.bakingo.com/promise-design_0.png?tr=w-139,dpr-1&q=50);
+    background-size: cover;
+}
+.pho2name{
+    height: 40px;
+    width:200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pho2name p{
+    font-size: 1.2rem;
+    font-weight: bolder;
+}
+
+.pro-pic3{
+    height: 200px;
+    width: 250px;
+}
+
+.pho3{
+    height: 130px;
+    width: 200px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-image: url(https://bkmedia.bakingo.com/promise-order_0.png?tr=w-139,dpr-1&q=50);
+    background-size: cover;
+}
+.pho3name{
+    height: 40px;
+    width:200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pho3name p{
+    font-size: 1.2rem;
+    font-weight: bolder;
+}
+
+.pro-pic4{
+    height: 200px;
+    width: 250px;
+}
+
+.pho4{
+    height: 130px;
+    width: 200px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-image: url(https://bkmedia.bakingo.com/promise-baked_0.png?tr=w-139,dpr-1&q=50);
+    background-size: cover;
+}
+.pho4name{
+    height: 40px;
+    width:200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pho4name p{
+    font-size: 1.2rem;
+    font-weight: bolder;
+}
+
+.ticket{
+    height: 700px;
+    width: 100%;
+    align-items: center;
+    display: flex;
+}
+
+.the-magical-ticket{
+    height: 650px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ticket-pic{
+    height: 600px;
+    width: 1700px;
+    background-image: url(https://bkmedia.bakingo.com/occ-rem-desktop.png);
+    background-size:cover;
+}
+
+.about{
+    height: 40px;
+    width: 100%;
+    background-color:#f3edee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about p{
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.navfoot{
+    height: 700px;
+    width: 100%;
+    background-color: #edcad3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     
+}
+
+
