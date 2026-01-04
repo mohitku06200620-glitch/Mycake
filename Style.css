@@ -12,6 +12,7 @@
     justify-content: center;
     align-items: center;
     display: flex;
+    position: fixed;
 }
 
 .logo{
@@ -708,5 +709,6 @@
     justify-content: center;
      
 }
+
 
 
